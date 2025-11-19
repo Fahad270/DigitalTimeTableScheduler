@@ -54,3 +54,8 @@ Each table handles different parts of the scheduling system.
 5. Add MySQL Connector JAR to `lib/`  
 6. Run the main file:
 
+## Team Members
+Hamzah Shaikh - Frontend.
+Bushra Sayed - Frontend.
+Fahad Syed - Backend .
+
